@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visit BG Ohio - Facebook Feed</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: transparent;
+      overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    #feed-container {
+      width: 322px;
+      height: 358px;
+      max-width: 100%;
+      max-height: 100%;
+      overflow: hidden;
+      position: relative;
+      background: transparent;
+    }
+
+    #curator-feed-default-feed-layout {
+      width: 100%;
+      height: 100%;
+    }
+
+    /* Clean white rounded card styling */
+    .crt-post {
+      background: #ffffff !important;
+      border-radius: 10px !important;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
+      overflow: hidden !important;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+    }
+
+    .crt-post-content,
+    .crt-post-text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+      color: #1f2937 !important;
+    }
+
+    /* Disable click popups and interactive link clicks */
+    .crt-post,
+    .crt-post a,
+    .crt-post-content,
+    .crt-image-c {
+      pointer-events: none !important;
+      cursor: default !important;
+    }
+
+    /* Hide popups, navigation arrows, and load more clutter */
+    .crt-popup-wrapper,
+    .crt-popup,
+    .crt-feed-arrow,
+    .crt-load-more,
+    .crt-load-more-container,
+    button.crt-arrow,
+    .crt-carousel-arrow,
+    .crt-prev,
+    .crt-next {
+      display: none !important;
+      visibility: hidden !important;
+      pointer-events: none !important;
+    }
+
+    /* Keep free-plan Powered by Curator.io attribution subtle and intact */
+    .crt-logo {
+      opacity: 0.65 !important;
+      font-size: 10px !important;
+      margin-top: 4px !important;
+      text-align: center !important;
+    }
+  </style>
+</head>
+<body>
+  <div id="feed-container">
+    <div id="curator-feed-default-feed-layout">
+      <a href="https://curator.io" target="_blank" rel="noopener noreferrer" class="crt-logo crt-tag">Powered by Curator.io</a>
+    </div>
+  </div>
+
+  <script type="text/javascript">
+    (function(){
+      var i,e,d=document,s="script";
+      i=d.createElement("script");
+      i.async=1;
+      i.charset="UTF-8";
+      i.src="https://cdn.curator.io/published/d729bbce-70dc-443d-9315-0c25f2e5e5b3.js";
+      e=d.getElementsByTagName(s)[0];
+      e.parentNode.insertBefore(i, e);
+    })();
+  </script>
+</body>
+</html>
